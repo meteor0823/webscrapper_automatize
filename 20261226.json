@@ -1,0 +1,3402 @@
+[
+  {
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "longitude": -120.192651,
+    "id": "6022045407",
+    "created": "2026-12-26T12:50:51Z",
+    "contract_time": "full_time",
+    "salary_max": 59483.82,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0NTQwNyIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.rb7xh53m87v1jsfv9oosP2-VdH58qTBOHNdIp6h-D4U",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents - Relocation to Hershey, PA Required",
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "latitude": 34.613597,
+    "location": {
+      "display_name": "Buellton, Santa Barbara County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "California",
+        "Santa Barbara County",
+        "Buellton"
+      ]
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022045407?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=337A2CC7ABAFC103127A04C38A0A047A70366BA2",
+    "salary_min": 59483.82,
+    "salary_is_predicted": "1"
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Earn cash this Winter. Deliver with Uber!",
+    "description": "Your Schedule. Your Goals. Start Delivering with Uber Eats. What is Uber? Delivering with Uber Eats is an alternative to a part-time or full-time job and can get you earning cash quickly. Delivering with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). For a limited time, earn an extra $450 when you complete 45 deliveries in 14 days with Uber Eats.* T&Cs apply. Why Deliver With Uber? Receive …",
+    "category": {
+      "label": "Travel Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs"
+    },
+    "longitude": -72.6102,
+    "latitude": 42.48624,
+    "id": "6022044807",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Uber eats"
+    },
+    "location": {
+      "display_name": "South Deerfield, Franklin County",
+      "area": [
+        "US",
+        "Massachusetts",
+        "Franklin County",
+        "South Deerfield"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "created": "2026-12-26T12:49:52Z",
+    "salary_max": 25570.5,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044807?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=D0F58210C999C18061C80B54969F60B5E375658C",
+    "salary_is_predicted": "1",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0NDgwNyIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.iKWZH8xlk4v0-yCz1K5VPJvWAd4Y5oAAU7y05nnp4P0",
+    "salary_min": 25570.5
+  },
+  {
+    "location": {
+      "display_name": "Solana Beach, San Diego County",
+      "area": [
+        "US",
+        "California",
+        "San Diego County",
+        "Solana Beach"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044642?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=BE482E886A2283C936CFF23128B09B0D924D1FD3",
+    "salary_is_predicted": "1",
+    "salary_min": 54647.2,
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "latitude": 32.991155,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "title": "Youth Development Specialist - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:49:24Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0NDY0MiIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.I-ZG1IdghKS6TEzUqf1uKdboBzLBcdIo9oK_Reu34dE",
+    "salary_max": 54647.2,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022044642",
+    "longitude": -117.271148
+  },
+  {
+    "location": {
+      "display_name": "Tequesta, Palm Beach County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Florida",
+        "Palm Beach County",
+        "Tequesta"
+      ]
+    },
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044632?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=CD11524F7ED79EB6AE5EAFD036F504F8650113CC",
+    "salary_min": 49919.77,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "latitude": 26.960784,
+    "created": "2026-12-26T12:49:23Z",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0NDYzMiIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.NDNoaXi83mRL8EemuxA2uOMIPiJVnAsH8ZKQ_QEqISY",
+    "salary_max": 49919.77,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022044632",
+    "longitude": -80.097366,
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "title": "House Parents - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_max": 52317.87,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQ0NjMxIn0.P7ejBh24Z3UODlirmSqYOCuZ9-zk5xDuzhzSXAmThw0",
+    "created": "2026-12-26T12:49:23Z",
+    "contract_time": "full_time",
+    "id": "6022044631",
+    "longitude": -97.400287,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044631?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=1C3BC5BDDD42B67D65FD3411C847BE1F851EAA90",
+    "salary_is_predicted": "1",
+    "salary_min": 52317.87,
+    "location": {
+      "display_name": "Corpus Christi, Nueces County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Texas",
+        "Nueces County",
+        "Corpus Christi"
+      ]
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "latitude": 27.802848,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "latitude": 37.684363,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044621?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=B7B72C1126192DA4F390F8A0F1F1737248725232",
+    "salary_is_predicted": "1",
+    "salary_min": 52783.34,
+    "location": {
+      "display_name": "Wichita, Sedgwick County",
+      "area": [
+        "US",
+        "Kansas",
+        "Sedgwick County",
+        "Wichita"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "longitude": -97.332753,
+    "id": "6022044621",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0NDYyMSIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.R4LmFS0__-g2OE9n3AwFqmvDLYXyDfWlp0fWFD5rvWc",
+    "salary_max": 52783.34,
+    "created": "2026-12-26T12:49:22Z",
+    "contract_time": "full_time",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required"
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022044618",
+    "longitude": -112.190712,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:49:22Z",
+    "salary_max": 52895.21,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0NDYxOCIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.j1awL62snacG4v15wXFbsILoxg1k5smUaple4dyi_9k",
+    "latitude": 41.32709,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "location": {
+      "area": [
+        "US",
+        "Utah",
+        "Weber County",
+        "North Ogden"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "North Ogden, Weber County"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044618?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=EFA9C10859B22A2F4553189B615A1E5FECBF44BD",
+    "salary_min": 52895.21,
+    "salary_is_predicted": "1"
+  },
+  {
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "longitude": -97.5164,
+    "id": "6022044622",
+    "created": "2026-12-26T12:49:22Z",
+    "contract_time": "full_time",
+    "salary_max": 52821.56,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQ0NjIyIn0.O2eBjyZGMDxi9HfmWGX-oBYpVG-LucG4uiBbEJrxrxs",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents - Relocation to Hershey, PA Required",
+    "latitude": 35.4678,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "location": {
+      "display_name": "Oklahoma City, Oklahoma County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Oklahoma",
+        "Oklahoma County",
+        "Oklahoma City"
+      ]
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044622?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=6C6E24CBB3D5D85E2F8A3A1D6797CE3E7023ADDE",
+    "salary_is_predicted": "1",
+    "salary_min": 52821.56
+  },
+  {
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_max": 59452.29,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQ0NjIwIn0.4F0teyXX3ZJyV6nWrFHhmT-l0G-AZysczkssISuIVBk",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:49:22Z",
+    "longitude": -86.214782,
+    "id": "6022044620",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044620?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=8867E93CE2C0B80A74D95474B0C56FBEB0803677",
+    "salary_min": 59452.29,
+    "salary_is_predicted": "1",
+    "location": {
+      "area": [
+        "US",
+        "Florida",
+        "Walton County",
+        "Defuniak Springs"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Defuniak Springs, Walton County"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "latitude": 30.824765,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    }
+  },
+  {
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "latitude": 29.024691,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "location": {
+      "display_name": "Clute, Brazoria County",
+      "area": [
+        "US",
+        "Texas",
+        "Brazoria County",
+        "Clute"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044619?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=D18C31500CAF7B26C40039F22CF8644495DC1742",
+    "salary_is_predicted": "1",
+    "salary_min": 57740.25,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022044619",
+    "longitude": -95.398829,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:49:22Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQ0NjE5In0.0XdCju9lSmYEc8s5OSV6pkSxZKU3H4nLx5iVurnfceM",
+    "salary_max": 57740.25,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents - Relocation to Hershey, PA Required"
+  },
+  {
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "id": "6022044616",
+    "longitude": -86.70139,
+    "created": "2026-12-26T12:49:22Z",
+    "contract_time": "full_time",
+    "salary_max": 55159.69,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0NDYxNiIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.rKitjO8CuL6Z7WOYzl2cu8LVvDYz7UrUtwGOc02yba8",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Driver gig - Earn on your schedule",
+    "latitude": 46.43694,
+    "category": {
+      "label": "Travel Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs"
+    },
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "location": {
+      "display_name": "Christmas, Alger County",
+      "area": [
+        "US",
+        "Michigan",
+        "Alger County",
+        "Christmas"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044616?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=1472DAFDDD22847DFD78C0C48488A0F649376294",
+    "salary_min": 55159.69,
+    "salary_is_predicted": "1"
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022044623",
+    "longitude": -118.080078,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:49:22Z",
+    "salary_max": 55155.38,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0NDYyMyIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.Sg_sgZm78rO1hN5J76gUKQtx4iTiR_KTf9filjdPI3E",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "latitude": 33.86483,
+    "location": {
+      "area": [
+        "US",
+        "California",
+        "Los Angeles County",
+        "Cerritos"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Cerritos, Los Angeles County"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044623?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=567F6A13E13FA4FEF2774B10676371C094E91085",
+    "salary_is_predicted": "1",
+    "salary_min": 55155.38
+  },
+  {
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:49:21Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQ0NjEwIn0.GceUoXU3IfPTFu_3AqjixCFh8Oe3bESBplKFfAhuqYA",
+    "salary_max": 57207.76,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022044610",
+    "longitude": -76.6054,
+    "location": {
+      "display_name": "East Case, Baltimore",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Maryland",
+        "Baltimore County",
+        "Baltimore",
+        "East Case"
+      ]
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022044610?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=B04928CD5588B0D79BC2AAA45055AA9DA01C915F",
+    "salary_is_predicted": "1",
+    "salary_min": 57207.76,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "latitude": 39.291,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    }
+  },
+  {
+    "location": {
+      "area": [
+        "US",
+        "Texas",
+        "Dallas",
+        "Buckingham"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Buckingham, Dallas"
+    },
+    "salary_min": 41991.11,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022043943?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=D69BB80D97ED3CF859DF3D705B8E5DB56B61CA0D",
+    "salary_is_predicted": "1",
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs",
+      "label": "Travel Jobs"
+    },
+    "latitude": 32.910814,
+    "title": "Earn Extra Income Driving",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:47:23Z",
+    "contract_time": "full_time",
+    "salary_max": 41991.11,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0Mzk0MyIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.GMlFd3Z6bQblnVY3MNSDswXnikRltBqdZyAPaoP4Cd0",
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "id": "6022043943",
+    "longitude": -96.732085
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQzOTUwIn0.pbkuxwv_lLy6Xtr5Zj7_c8neS2NGpHYWdzv10BzMxpI",
+    "salary_max": 51967.05,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:47:23Z",
+    "id": "6022043950",
+    "longitude": -81.477184,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_min": 51967.05,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022043950?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=B3761A88EE6234B7A2246AC3CF85A2C23923D307",
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Amelia Island, Nassau County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Florida",
+        "Nassau County",
+        "Amelia Island"
+      ]
+    },
+    "latitude": 30.621837,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Driver - Flexible hours. Instant Pay.",
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "id": "6022043937",
+    "longitude": -86.70139,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:47:22Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQzOTM3In0.hAakXoovNEBACuuc-snAcpuL2A3pDoD5XP3KxY4vhxw",
+    "salary_max": 37543.68,
+    "category": {
+      "label": "Travel Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs"
+    },
+    "latitude": 46.43694,
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Michigan",
+        "Alger County",
+        "Christmas"
+      ],
+      "display_name": "Christmas, Alger County"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022043937?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=137393608929A2AE44F9D12121599F820DDD2F4F",
+    "salary_min": 37543.68,
+    "salary_is_predicted": "1"
+  },
+  {
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:47:21Z",
+    "contract_time": "full_time",
+    "salary_max": 55695.06,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MzkxNCIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.EYP8tCh-jYzzyeOwmZdcfGhfgOVH53Kzb6IeO8_Y4oc",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022043914",
+    "longitude": -89.080081,
+    "location": {
+      "display_name": "Pana, Christian County",
+      "area": [
+        "US",
+        "Illinois",
+        "Christian County",
+        "Pana"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022043914?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=C5FBB632AFEE69F3FDECD2D4B635B25E7B02CC51",
+    "salary_is_predicted": "1",
+    "salary_min": 55695.06,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "latitude": 39.388931
+  },
+  {
+    "latitude": 39.187593,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "salary_min": 59847.25,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022043913?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=975FA09D9613C3AD892A6C1527E1AF7EC52C232A",
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Madeira, Hamilton County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Ohio",
+        "Hamilton County",
+        "Madeira"
+      ]
+    },
+    "longitude": -84.372605,
+    "id": "6022043913",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "salary_max": 59847.25,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQzOTEzIn0.8hFZ-5orXnduBEyUnI4qQ34wslgrUFlG0ygmNaPg1gs",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:47:21Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required"
+  },
+  {
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "latitude": 40.312798,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022043912?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=9D4493F1F43F14B61C6766A2D2F6E5A895D08F8F",
+    "salary_min": 54399.8,
+    "salary_is_predicted": "1",
+    "location": {
+      "area": [
+        "US",
+        "Utah",
+        "Utah County",
+        "Orem"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Orem, Utah County"
+    },
+    "id": "6022043912",
+    "longitude": -111.726202,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "salary_max": 54399.8,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQzOTEyIn0.12N5_Vwlh4KXn_jNnVVZjAfe0HQEpqYV-P_9_Az4-MQ",
+    "created": "2026-12-26T12:47:20Z",
+    "contract_time": "full_time",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required"
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "longitude": -74.13121,
+    "id": "6022043906",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:47:19Z",
+    "salary_max": 61642.81,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQzOTA2In0.T5P-6P1LKJmBfB0c1wiUUdKe56qLw2jG5wBuVu0YHZA",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "latitude": 40.858447,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New Jersey",
+        "Passaic County",
+        "Passaic"
+      ],
+      "display_name": "Passaic, Passaic County"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022043906?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=130E5AE60B174AB849167F260AF62BC1940C9DE1",
+    "salary_is_predicted": "1",
+    "salary_min": 61642.81
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MzkwMSIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.3f73fPGCigk9G-R52yywdEPUxBV8HyrVcLov-OjD9Zc",
+    "salary_max": 100082.88,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:47:18Z",
+    "longitude": -83.832235,
+    "id": "6022043901",
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …",
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_min": 100082.88,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022043901?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=4EA840985A79D5F6994022B0DB14C3C22B462E4F",
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Ohio",
+        "Clark County",
+        "Springfield"
+      ],
+      "display_name": "Springfield, Clark County"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Encompass Health"
+    },
+    "latitude": 39.934767
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Substance Use Counselor",
+    "description": "Who is Alpharus Health? Alpharus Health is a national nonprofit behavioral health provider dedicated to helping people build healthier lives. For nearly 60 years, we have provided substance use and mental health treatment that helps individuals, families, and communities find healing, hope, and lasting wellbeing. Our mission is simple: We help people build healthier lives. By combining clinical expertise with a person-centered approach, we help people build the skills, resilience, and support s…",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "longitude": -94.872471,
+    "id": "6022043405",
+    "company": {
+      "display_name": "Alpharus Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "latitude": 40.346102,
+    "created": "2026-12-26T12:45:41Z",
+    "location": {
+      "area": [
+        "US",
+        "Missouri",
+        "Nodaway County",
+        "Maryville"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Maryville, Nodaway County"
+    },
+    "redirect_url": "https://www.adzuna.com/details/6022043405?utm_medium=api&utm_source=abfa41a4",
+    "salary_min": 62402.87,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQzNDA1In0.Y4KmzjD0CT8hz8PTwIWZ6tAB0RxfNkbJxOAOO3tz-oU",
+    "salary_is_predicted": "1",
+    "salary_max": 62402.87
+  },
+  {
+    "title": "Houseparents - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0Mjk1NSIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0._mWcgk7Mxow8GsW3kNHb9DVgZmzQHaAKCcIW7-I_CR4",
+    "salary_max": 52894.91,
+    "created": "2026-12-26T12:44:54Z",
+    "contract_time": "full_time",
+    "longitude": -95.877363,
+    "id": "6022042955",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042955?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=1C2FD5C79C2C2506AA5718695A6A0C332E217B14",
+    "salary_is_predicted": "1",
+    "salary_min": 52894.91,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Iowa",
+        "Pottawattamie County",
+        "Council Bluffs"
+      ],
+      "display_name": "Council Bluffs, Pottawattamie County"
+    },
+    "latitude": 41.23296,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042954?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=5E0C726FC965CFCD123960E0D1E5DE9590D044BA",
+    "salary_min": 55686.66,
+    "location": {
+      "area": [
+        "US",
+        "Texas",
+        "Floyd County",
+        "Floydada"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Floydada, Floyd County"
+    },
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "latitude": 33.984523,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyOTU0In0.CHSaBWINwpUszyGcWUC5pbj2nUHjT1qyMSbcTsqltYA",
+    "salary_max": 55686.66,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:44:54Z",
+    "longitude": -101.337657,
+    "id": "6022042954",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0Mjk0OCIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.Zyfy3A-WwGjdBVurHs95VzcjpnD4guahU-HC5TcYEJM",
+    "salary_max": 49644.6,
+    "created": "2026-12-26T12:44:52Z",
+    "contract_time": "full_time",
+    "id": "6022042948",
+    "longitude": -118.151459,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042948?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=195AD07135A3D5482577AE239215BF8ECCFFDAEA",
+    "salary_is_predicted": "1",
+    "salary_min": 49644.6,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "California",
+        "Los Angeles County",
+        "Bell Gardens"
+      ],
+      "display_name": "Bell Gardens, Los Angeles County"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "latitude": 33.965292
+  },
+  {
+    "longitude": -117.725812,
+    "id": "6022042947",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "salary_max": 57849.39,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0Mjk0NyIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0._pteeSKvFX0L05M2lY9DUFvaQbSHUrj5tS3FVBfKnR4",
+    "created": "2026-12-26T12:44:52Z",
+    "contract_time": "full_time",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents - Relocation to Hershey, PA Required",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "latitude": 33.576138,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042947?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=5FF8E9B4F8398F4BE77AC813DD11D165872138BA",
+    "salary_min": 57849.39,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "California",
+        "Orange County",
+        "Aliso Viejo"
+      ],
+      "display_name": "Aliso Viejo, Orange County"
+    }
+  },
+  {
+    "location": {
+      "display_name": "Toquerville, Washington County",
+      "area": [
+        "US",
+        "Utah",
+        "Washington County",
+        "Toquerville"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042945?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=22B2F4E2F5B599D8228C0E42ADD503AC04FF516D",
+    "salary_min": 55009.14,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "latitude": 37.290425,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:44:52Z",
+    "contract_time": "full_time",
+    "salary_max": 55009.14,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyOTQ1In0.K173UPqh_DOGGWWw6Rqv7d5--9jOjYcvAnXaW5cqzSo",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "longitude": -113.281239,
+    "id": "6022042945"
+  },
+  {
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:44:51Z",
+    "salary_max": 41476.93,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyOTQwIn0.3HYvu1XOYemqT6MsPo635dvdyLwMBUCsR-5uoSyhJEw",
+    "description": "Earn at least $2040 driving with Uber when you complete your first 135 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 135 trips with Ub…",
+    "longitude": -84.267137,
+    "id": "6022042940",
+    "title": "Part-time gig: Earn at least $2040 for your first 135 trips, guaranteed.",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "location": {
+      "display_name": "Dunaire, DeKalb County",
+      "area": [
+        "US",
+        "Georgia",
+        "DeKalb County",
+        "Dunaire"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042940?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=F669C9BF97F3A8E675C9E48EC78F72453BB18A99",
+    "salary_min": 41476.93,
+    "latitude": 33.738472,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "part-time-jobs",
+      "label": "Part time Jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Uber"
+    }
+  },
+  {
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042937?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=B00DB5C0B910ADC92481394035A0236E685D48C8",
+    "salary_min": 49118.38,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Utah",
+        "Salt Lake County",
+        "Bluffdale"
+      ],
+      "display_name": "Bluffdale, Salt Lake County"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "latitude": 40.489671,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyOTM3In0.PIXj--9fS03gAbNpQnMaUXkF0lcPl1sxChcDCXR1TI8",
+    "salary_max": 49118.38,
+    "created": "2026-12-26T12:44:51Z",
+    "contract_time": "full_time",
+    "longitude": -111.938824,
+    "id": "6022042937",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "longitude": -82.483476,
+    "id": "6022042923",
+    "created": "2026-12-26T12:44:50Z",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MjkyMyIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.j9CUnvFRQLNI3BSLfIcxDLwKy0V_Sc11GE6YyF1EtgU",
+    "salary_max": 50701.44,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "latitude": 29.119323,
+    "location": {
+      "display_name": "Dunnellon, Marion County",
+      "area": [
+        "US",
+        "Florida",
+        "Marion County",
+        "Dunnellon"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_min": 50701.44,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042923?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=AEB18C444578A79A772C9BA7DB9C6F85E6AFBE2B",
+    "salary_is_predicted": "1"
+  },
+  {
+    "longitude": -77.808912,
+    "id": "6022042916",
+    "description": "Earn at least $1685 driving with Uber when you complete your first 160 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 160 trips with Ub…",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MjkxNiIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.E44030YgxtR-T1veNTB1PkyEXYtLaDkIEAW0hiG3DmY",
+    "salary_max": 44613.57,
+    "created": "2026-12-26T12:44:50Z",
+    "contract_time": "full_time",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Driver gig - Earn at least $1685 by driving 160 trips with Uber",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs",
+      "label": "Travel Jobs"
+    },
+    "latitude": 43.190502,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Uber"
+    },
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042916?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=1279AC0F71AB831AB7333B922AE828DEBBE6991C",
+    "salary_min": 44613.57,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New York",
+        "Monroe County",
+        "Spencerport"
+      ],
+      "display_name": "Spencerport, Monroe County"
+    }
+  },
+  {
+    "description": "Earn at least $2505 driving with Uber when you complete your first 185 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 185 trips with Ub…",
+    "longitude": -75.689077,
+    "id": "6022042921",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:44:50Z",
+    "salary_max": 32885.1,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyOTIxIn0.7UI82__0qY7oeAaO2V7mcy05Eh6Lbr3TuFDI7EvjfFY",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Drive with Uber: Earn at least $2505 when you complete 185 trips with Uber, guaranteed",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs",
+      "label": "Travel Jobs"
+    },
+    "latitude": 39.779423,
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Delaware",
+        "New Castle County",
+        "Hockessin"
+      ],
+      "display_name": "Hockessin, New Castle County"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042921?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=16A5E0849D829912E482E49DFA4814E4D10A9F3D",
+    "salary_is_predicted": "1",
+    "salary_min": 32885.1
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyNzc5In0.TARiIbEKm8xXod2o61Put-0X0mSPk7til2VJtmm5I9I",
+    "salary_max": 40547.27,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:44:19Z",
+    "longitude": -81.695486,
+    "id": "6022042779",
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "title": "Alternatives To Cash Jobs - Drive with Uber",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042779?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=6E1065E71B930645B2A711AE23805A90F11D0261",
+    "salary_min": 40547.27,
+    "location": {
+      "display_name": "Jacksonville, Duval County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Florida",
+        "Duval County",
+        "Jacksonville"
+      ]
+    },
+    "latitude": 30.356553,
+    "category": {
+      "tag": "travel-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Travel Jobs"
+    },
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:42:24Z",
+    "salary_max": 54677.8,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyMjMxIn0.DisQk-q_l2Z7wjjAuyxUcfUU99aMvx2QCBBIwgUHd0A",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022042231",
+    "longitude": -82.38926,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Florida",
+        "Hillsborough County",
+        "Temple Terrace"
+      ],
+      "display_name": "Temple Terrace, Hillsborough County"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042231?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=AF83F77A2E07FAEA00C81EC97ACCB8E4650152D7",
+    "salary_min": 54677.8,
+    "salary_is_predicted": "1",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "latitude": 28.035296,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    }
+  },
+  {
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New Hampshire",
+        "Rockingham County",
+        "East Derry"
+      ],
+      "display_name": "East Derry, Rockingham County"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042215?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=9A5F2CFE9A8CCA14CB3575F78B1ECA1B9B185C69",
+    "salary_min": 141521.86,
+    "salary_is_predicted": "1",
+    "latitude": 42.891,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "company": {
+      "display_name": "Rula Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "title": "Licensed Independent Clinical Social Worker (LICSW) (No Associates) - Remote",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "contract_type": "contract",
+    "created": "2026-12-26T12:42:23Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MjIxNSIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.ZlROUl51JAnzA2zalHYPQHzJpA9WmVZZHmA4nyFUnyc",
+    "salary_max": 141521.86,
+    "description": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers at Rula to focus on what they do best; helping clients get better. We are expanding our network of licensed providers in New Hampshire. Providers in the Rula network are 1099 contractors, have no minimum caseloads and co…",
+    "longitude": -71.27922,
+    "id": "6022042215"
+  },
+  {
+    "location": {
+      "display_name": "Oakbrook Terrace, DuPage County",
+      "area": [
+        "US",
+        "Illinois",
+        "DuPage County",
+        "Oakbrook Terrace"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042225?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=6A578E1907AF83216FE538DA60E0172DF150FFF2",
+    "salary_min": 49495.31,
+    "salary_is_predicted": "1",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "latitude": 41.85003,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:42:23Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyMjI1In0.crlEAm5iVUSqCdtsqXQYlItHtePMfMxai563MrMBLAM",
+    "salary_max": 49495.31,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022042225",
+    "longitude": -87.964508,
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "latitude": 41.265032,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Illinois",
+        "Will County",
+        "Braidwood"
+      ],
+      "display_name": "Braidwood, Will County"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042208?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=FAA8986AE1F27E3D6A160BB501E64A836E976C99",
+    "salary_min": 51085.31,
+    "salary_is_predicted": "1",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "longitude": -88.212282,
+    "id": "6022042208",
+    "created": "2026-12-26T12:42:22Z",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyMjA4In0.efY06a1HD2EE5yRpISBscSthIduL_ds-ey-uSHMycX4",
+    "salary_max": 51085.31
+  },
+  {
+    "salary_max": 35528.22,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQyMTk5In0.kSL90x2Ufb8290X9tQRD9Hakr5e7GMe2vSuRXGtRELw",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:42:21Z",
+    "id": "6022042199",
+    "longitude": -75.264965,
+    "description": "Earn at least $1800 driving with Uber when you complete your first 170 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 170 trips with Ub…",
+    "title": "Part-time gig: Earn at least $1800 in your first 170 trips.",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_min": 35528.22,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022042199?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=61807AC96DA7B3BD8AECA40A028353693F255903",
+    "salary_is_predicted": "1",
+    "location": {
+      "area": [
+        "US",
+        "New York",
+        "Oneida County",
+        "Holland Patent"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Holland Patent, Oneida County"
+    },
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "part-time-jobs",
+      "label": "Part time Jobs"
+    },
+    "latitude": 43.252666
+  },
+  {
+    "location": {
+      "display_name": "Novato, Marin County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "California",
+        "Marin County",
+        "Novato"
+      ]
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022041480?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=D3616AC21B78938125E95D03008E6A679048B7BF",
+    "salary_is_predicted": "1",
+    "salary_min": 57415.24,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "latitude": 38.121815,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:39:59Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MTQ4MCIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.FO4Jyur3SfUFXflXt5V1rzn-ixaZV_gUPBmrlwvJo_M",
+    "salary_max": 57415.24,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022041480",
+    "longitude": -122.548587,
+    "title": "Youth Development Specialist - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "redirect_url": "https://www.adzuna.com/land/ad/6022041481?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=4541C46869733ECDE6DCA719A58F7650306F107E",
+    "salary_is_predicted": "1",
+    "salary_min": 59314.17,
+    "location": {
+      "area": [
+        "US",
+        "Texas",
+        "Coleman County",
+        "Santa Anna"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Santa Anna, Coleman County"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "latitude": 31.742093,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "salary_max": 59314.17,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQxNDgxIn0.q41ng46zjV0vtImymS7rFLaRIX7W_C-1umx1N8GU26I",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:39:59Z",
+    "id": "6022041481",
+    "longitude": -99.321725,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "title": "Youth Development Specialist - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "redirect_url": "https://www.adzuna.com/land/ad/6022041475?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=7C0BC4CF1BA0C07FFBB1551D9C63DB86E20176EF",
+    "salary_is_predicted": "1",
+    "salary_min": 59617.74,
+    "location": {
+      "display_name": "Wallis, Austin County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Texas",
+        "Austin County",
+        "Wallis"
+      ]
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "latitude": 29.631349,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MTQ3NSIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.MeZp9ZUriuYQRpDiOMLHjUYJg9hTxKJG_lyi3nqnUpU",
+    "salary_max": 59617.74,
+    "created": "2026-12-26T12:39:58Z",
+    "contract_time": "full_time",
+    "id": "6022041475",
+    "longitude": -96.065236,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "latitude": 34.685056,
+    "company": {
+      "display_name": "Rula Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022041454?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=22EC47ABB4528FC0EAEA96101FBA65C76966C52F",
+    "salary_is_predicted": "1",
+    "salary_min": 144057.5,
+    "location": {
+      "area": [
+        "US",
+        "California",
+        "Los Angeles County",
+        "Roosevelt Corner"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Roosevelt Corner, Los Angeles County"
+    },
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Licensed Mental Health Therapist",
+    "id": "6022041454",
+    "longitude": -118.072673,
+    "description": "About Rula: At Rula, our mission is simple: help people get better. We partner with a nationwide network of licensed clinicians committed to delivering compassionate, effective care for individuals, couples, and families. We make this possible by supporting our providers at every step. From marketing and insurance to billing and technology, we take care of the administrative work so you can focus fully on helping clients heal and thrive . As a Rula therapist, you‘ll have true schedule autonomy …",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MTQ1NCIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.A23dbxsKCL15ZmrUoMkquF9TufwDCG4sdtkuNT5OJ1k",
+    "salary_max": 144057.5,
+    "created": "2026-12-26T12:39:57Z",
+    "contract_time": "full_time"
+  },
+  {
+    "latitude": 32.296118,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "location": {
+      "display_name": "Montezuma, Macon County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Georgia",
+        "Macon County",
+        "Montezuma"
+      ]
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022041457?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=3C5268993ACDC8493BEEFCCDF60090A71150BE60",
+    "salary_min": 46725.87,
+    "salary_is_predicted": "1",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022041457",
+    "longitude": -83.998169,
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:39:57Z",
+    "salary_max": 46725.87,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MTQ1NyIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.ur_EB4Bosv_2ySvcG3KBb1ZVJO6ypxISaN222QCv5UY"
+  },
+  {
+    "salary_max": 44543.12,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQxNDU2In0.LOjoloysfz7ket-h_CIMe1MORoXq5Y8XTaqG2FJ03VE",
+    "created": "2026-12-26T12:39:57Z",
+    "contract_time": "full_time",
+    "id": "6022041456",
+    "longitude": -94.938192,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022041456?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=576EB248F6CF97C90745BD1F8C54A0212B8C9A4B",
+    "salary_min": 44543.12,
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Gladewater, Gregg County",
+      "area": [
+        "US",
+        "Texas",
+        "Gregg County",
+        "Gladewater"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "latitude": 32.526092,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Want Cash Jobs? Earn With Uber Instead",
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "longitude": -75.703137,
+    "id": "6022041455",
+    "contract_time": "full_time",
+    "created": "2026-12-26T12:39:57Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQxNDU1In0.miE7p6rqv6iFlJBAGMF68UqaRl6JBpjpfKzyAo3B_XI",
+    "salary_max": 36852.96,
+    "latitude": 43.879712,
+    "category": {
+      "label": "Travel Jobs",
+      "tag": "travel-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Uber"
+    },
+    "location": {
+      "display_name": "Copenhagen, Lewis County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New York",
+        "Lewis County",
+        "Copenhagen"
+      ]
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022041455?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=EEB5FEA8C478A971FB7DCF3AC491ECF360235A15",
+    "salary_min": 36852.96,
+    "salary_is_predicted": "1"
+  },
+  {
+    "category": {
+      "label": "Travel Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs"
+    },
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "latitude": 40.178442,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022041453?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=9EE17CEC82F555C67800CE99F4D67F200AAE76C7",
+    "salary_is_predicted": "1",
+    "salary_min": 52965.38,
+    "location": {
+      "display_name": "Horsham, Montgomery County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Pennsylvania",
+        "Montgomery County",
+        "Horsham"
+      ]
+    },
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Side gig: Earn at least $2430 in your first 180 trips with Uber, guaranteed.",
+    "longitude": -75.128506,
+    "id": "6022041453",
+    "description": "Earn at least $2430 driving with Uber when you complete your first 180 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 180 trips with Ub…",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MTQ1MyIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.MWx82LB_vUaorgitLYOxbgsUNcGKMuLUi-0XaApBPx8",
+    "salary_max": 52965.38,
+    "created": "2026-12-26T12:39:57Z",
+    "contract_time": "full_time"
+  },
+  {
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Encompass Health"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "latitude": 39.60006,
+    "location": {
+      "area": [
+        "US",
+        "Ohio",
+        "Montgomery County",
+        "Washington"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Washington, Montgomery County"
+    },
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022041423?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=CE2A3A24CC65593F4F0C1FA6196F01E504F66A2F",
+    "salary_min": 97111.95,
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …",
+    "longitude": -84.16602,
+    "id": "6022041423",
+    "created": "2026-12-26T12:39:52Z",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MTQyMyIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.vl1f-avnZBC8w4vXl24cqaL_gl3IwNE3Rbk4RpHDzdI",
+    "salary_max": 97111.95,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation"
+  },
+  {
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "latitude": 37.985,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040758?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=5E8C8BEB1E32501F4044E260F5AC985C9B5E4B2D",
+    "salary_min": 55750.32,
+    "location": {
+      "display_name": "Christopher, Franklin County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Illinois",
+        "Franklin County",
+        "Christopher"
+      ]
+    },
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "longitude": -89.057,
+    "id": "6022040758",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MDc1OCIsInMiOiJ6Q0p5VTFZQjhoRzlUOThHZ1JNZFBRIn0.1z8gMX-9AfUVk0-WtvlMvKgCIA4sxvTEf5gRusVmjew",
+    "salary_max": 55750.32,
+    "created": "2026-12-26T12:37:54Z",
+    "contract_time": "full_time"
+  },
+  {
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "longitude": -96.67572,
+    "id": "6022040752",
+    "created": "2026-12-26T12:37:53Z",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQwNzUyIn0.zdOlfDPzpQyBOMsPeIpLbORY29vJDTjYJVmjPhe9bXI",
+    "salary_max": 35981.73,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "Alternatives To Cash Jobs - Drive with Uber",
+    "latitude": 33.0357,
+    "category": {
+      "label": "Travel Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Uber"
+    },
+    "location": {
+      "area": [
+        "US",
+        "Texas",
+        "Collin County",
+        "Parker"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Parker, Collin County"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040752?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=422BFBBFBCD38C695D1720EFBF58CDB1FCED3F4B",
+    "salary_min": 35981.73,
+    "salary_is_predicted": "1"
+  },
+  {
+    "salary_min": 50792.14,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040718?se=zCJyU1YB8hG9T98GgRMdPQ&utm_medium=api&utm_source=abfa41a4&v=A649B37FC1B2C08C9A4BCFA36F0F1FD063D58306",
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Chardon, Geauga County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Ohio",
+        "Geauga County",
+        "Chardon"
+      ]
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "latitude": 41.579074,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "title": "Youth Development Specialist - Relocation to Hershey, PA Required",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_max": 50792.14,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiekNKeVUxWUI4aEc5VDk4R2dSTWRQUSIsImkiOiI2MDIyMDQwNzE4In0.atDI0P22w0ATiosz4QDUrTqNr0qhD5kS5AwOUVKcIUo",
+    "created": "2026-12-26T12:37:51Z",
+    "contract_time": "full_time",
+    "longitude": -81.208531,
+    "id": "6022040718",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…"
+  },
+  {
+    "latitude": 35.632279,
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDQwNzE2In0.Zi4JjAGdScyhacTSn2PR1QghT2Qjq0RTjqLsKeNdSn0",
+    "id": "6022040716",
+    "created": "2026-12-26T12:37:51Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040716?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=4BB436477DA04F3FBA8217FE685EF1F3DACFE269",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "longitude": -120.664187,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Paso Robles, San Luis Obispo County",
+      "area": [
+        "US",
+        "California",
+        "San Luis Obispo County",
+        "Paso Robles"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_max": 57670.8,
+    "salary_min": 57670.8,
+    "title": "House Parents - Relocation to Hershey, PA Required"
+  },
+  {
+    "latitude": 33.169073,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040719?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=A0CF8C1A9A616B8B7B541CAC805DE89F33D53EF6",
+    "created": "2026-12-26T12:37:51Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "id": "6022040719",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDQwNzE5In0.YnKyUPI8pOPX8j8zOCkti6gq7t3PCCCVBZ3atIKlgoA",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "longitude": -87.63838,
+    "title": "Houseparents - Relocation to Hershey, PA Required",
+    "salary_min": 57416.99,
+    "salary_max": 57416.99,
+    "location": {
+      "display_name": "Tuscaloosa, Tuscaloosa County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Alabama",
+        "Tuscaloosa County",
+        "Tuscaloosa"
+      ]
+    },
+    "salary_is_predicted": "1"
+  },
+  {
+    "latitude": 38.011439,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040717?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=CE3AFC117B5A2A59BCF0721692B021914659BDEB",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:37:51Z",
+    "id": "6022040717",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDQwNzE3In0.XfK26aIvuZX9XBj5EG-CeXCrxOM6aZiv0MgGbLyM92I",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "longitude": -89.236194,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required",
+    "salary_min": 50192.64,
+    "salary_max": 50192.64,
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Du Quoin, Perry County",
+      "area": [
+        "US",
+        "Illinois",
+        "Perry County",
+        "Du Quoin"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    }
+  },
+  {
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "salary_min": 72967.76,
+    "salary_max": 72967.76,
+    "location": {
+      "area": [
+        "US",
+        "Utah",
+        "Beaver County",
+        "Beaver"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Beaver, Beaver County"
+    },
+    "salary_is_predicted": "1",
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "longitude": -112.632734,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040698?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=19A011998B9615821E13295FEBCC8541E8623A09",
+    "created": "2026-12-26T12:37:49Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "id": "6022040698",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MDY5OCIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.s7M-hzrCJhNRFOoq6eO7KYKEjOwcWvBPggGR1B1Aaqc",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "latitude": 38.286383
+  },
+  {
+    "latitude": 39.853575,
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDQwNjkwIn0.y-HCwxwkfz50baEC3EASVLFxjAz-MUwL81_05Vv93r0",
+    "id": "6022040690",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:37:49Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040690?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=C03FAEAC171958D907CF58B7ACD5F14089F61D81",
+    "longitude": -84.337469,
+    "company": {
+      "display_name": "Encompass Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "location": {
+      "area": [
+        "US",
+        "Ohio",
+        "Montgomery County",
+        "Clayton"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Clayton, Montgomery County"
+    },
+    "salary_is_predicted": "1",
+    "salary_max": 108716.15,
+    "salary_min": 108716.15,
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation"
+  },
+  {
+    "latitude": 40.035067,
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …",
+    "contract_time": "full_time",
+    "id": "6022040693",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjA0MDY5MyIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.XDLSezDkC9DUx3oD_lRQulUBJbFJBOxewKAMHSy0Px8",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:37:49Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040693?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=F72EC8FBCF210410101E5E0C8AF61A6C77DE377C",
+    "company": {
+      "display_name": "Encompass Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -84.206708,
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Ohio",
+        "Miami County",
+        "Troy"
+      ],
+      "display_name": "Troy, Miami County"
+    },
+    "salary_min": 102215.99,
+    "salary_max": 102215.99,
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation"
+  },
+  {
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Xenia, Greene County",
+      "area": [
+        "US",
+        "Ohio",
+        "Greene County",
+        "Xenia"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_max": 95272.05,
+    "salary_min": 95272.05,
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation",
+    "longitude": -83.943736,
+    "company": {
+      "display_name": "Encompass Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDQwNjk0In0.gixvn1DI0kSx8OiLI7SoThpn6-7w8OHmAIkd7dnqESA",
+    "id": "6022040694",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:37:49Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022040694?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=874AEE7A47C0AA35FE9B3B39F502304BE9FB26F8",
+    "latitude": 39.682882
+  },
+  {
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "longitude": -96.690546,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "location": {
+      "display_name": "Sioux Falls, Minnehaha County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "South Dakota",
+        "Minnehaha County",
+        "Sioux Falls"
+      ]
+    },
+    "salary_is_predicted": "1",
+    "salary_max": 53164.97,
+    "salary_min": 53164.97,
+    "latitude": 43.542656,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:35:32Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025956?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=38C94CC7854117632F8098A2FA4DA523B035EF59",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1OTU2In0.E1kKM7U-apWHsjmNdRa9mLzIQvruY8r_N49UPaKlhn4",
+    "id": "6022025956"
+  },
+  {
+    "salary_min": 49431.82,
+    "salary_max": 49431.82,
+    "location": {
+      "area": [
+        "US",
+        "Ohio",
+        "Ashtabula County",
+        "Ashtabula"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Ashtabula, Ashtabula County"
+    },
+    "salary_is_predicted": "1",
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required",
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "longitude": -80.789809,
+    "id": "6022025957",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1OTU3In0.6CKYTuOtzoVJ6JKKkEOEHtm4bAbepg6OLRhWiAcNklo",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025957?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=112EF4352E350D40D2D189F78113EF19E0C6A62C",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:35:32Z",
+    "latitude": 41.865053
+  },
+  {
+    "latitude": 37.83236,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:35:32Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025958?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=5F7090F180DFFBE0C8CE1750DF516C5D9F15C192",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "id": "6022025958",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1OTU4In0.TvclHsTdb2E1JN_BX4d9XWsX6_ElxBp6OEnuwY0M6iQ",
+    "longitude": -121.187128,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "location": {
+      "display_name": "Manteca, San Joaquin County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "California",
+        "San Joaquin County",
+        "Manteca"
+      ]
+    },
+    "salary_is_predicted": "1",
+    "salary_min": 55457.24,
+    "salary_max": 55457.24
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1OTQzIn0.Nop5jd0QgsIhsIfeuFoBJe1_SUN59XmpTwke8jkZwsk",
+    "id": "6022025943",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025943?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=031BC4561F46BF1B458AA4F2B3FB113A986F5D0C",
+    "created": "2026-12-26T12:35:31Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "latitude": 31.5725,
+    "salary_max": 57960.55,
+    "salary_min": 57960.55,
+    "salary_is_predicted": "1",
+    "location": {
+      "area": [
+        "US",
+        "Georgia",
+        "McIntosh County",
+        "Shellman Bluff"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Shellman Bluff, McIntosh County"
+    },
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "longitude": -81.323333
+  },
+  {
+    "description": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers at Rula to focus on what they do best; helping clients get better. We are expanding our network of licensed providers in Nebraska. Providers in the Rula network are 1099 contractors, have no minimum caseloads and complet…",
+    "id": "6022025936",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTkzNiIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.S23l_p-gjPEgS_100XdQ9NuAEPJZBBuddef_l1oauZY",
+    "created": "2026-12-26T12:35:30Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025936?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=DFA2643EF904FF7F5DB38C0029F9381F1C5B195B",
+    "latitude": 40.843011,
+    "contract_type": "contract",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Nebraska",
+        "Lancaster County",
+        "Waverly"
+      ],
+      "display_name": "Waverly, Lancaster County"
+    },
+    "salary_is_predicted": "1",
+    "salary_min": 153374.45,
+    "salary_max": 153374.45,
+    "title": "Licensed Independent Mental Health Practitioner (LIMHP) (No Associates) - Remote",
+    "company": {
+      "display_name": "Rula Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -96.536913,
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    }
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTkyNCIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.LXi7pYb07tCH3JfwrZzWq7cfSN4TZtDPvnJ6GWIsgdw",
+    "id": "6022025924",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025924?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=11B7FC2F0954E25F9C92106604D1EE8088EC022B",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:35:30Z",
+    "latitude": 41.665018,
+    "salary_max": 70065.41,
+    "salary_min": 70065.41,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Iowa",
+        "Johnson County",
+        "Iowa City"
+      ],
+      "display_name": "Iowa City, Johnson County"
+    },
+    "salary_is_predicted": "1",
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -91.510356
+  },
+  {
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Uber"
+    },
+    "longitude": -77.304972,
+    "category": {
+      "label": "Travel Jobs",
+      "tag": "travel-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "salary_is_predicted": "1",
+    "location": {
+      "area": [
+        "US",
+        "New York",
+        "Wayne County",
+        "Ontario Center"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Ontario Center, Wayne County"
+    },
+    "salary_max": 34551.85,
+    "salary_min": 34551.85,
+    "title": "Earn on Your Schedule - Drive with Uber",
+    "latitude": 43.236186,
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTkyNSIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.JpIDlBBT7I63w3_7J6qjbSTDgmk59AyWPyID7AQ804I",
+    "id": "6022025925",
+    "created": "2026-12-26T12:35:30Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025925?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=2B1D0330C0F62160F1B6D7CAFA71277AFCE170AA"
+  },
+  {
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "location": {
+      "display_name": "Roodhouse, Greene County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Illinois",
+        "Greene County",
+        "Roodhouse"
+      ]
+    },
+    "salary_is_predicted": "1",
+    "salary_max": 45223.4,
+    "salary_min": 45223.4,
+    "longitude": -90.358106,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "created": "2026-12-26T12:35:30Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025937?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=08572174413D18C575DA76658AEC6B23EE6024FB",
+    "contract_time": "full_time",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTkzNyIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.-7U0DwseTvrxmDglIzxruZjauugo3BfbvUtszA0bJjE",
+    "id": "6022025937",
+    "latitude": 39.484647
+  },
+  {
+    "latitude": 44.72796,
+    "id": "6022025923",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTkyMyIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.r_49hW35zt4OVttBoYJPZYD8U_Z20XA2oKaFzM6dx7M",
+    "description": "Earn at least $1685 driving with Uber when you complete your first 160 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 160 trips with Ub…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025923?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=7DF0A6895C6658191C6AA54DD8BD398E17C87A60",
+    "created": "2026-12-26T12:35:30Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs",
+      "label": "Travel Jobs"
+    },
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -73.4631,
+    "salary_min": 59135.97,
+    "salary_max": 59135.97,
+    "location": {
+      "display_name": "Plattsburgh, Clinton County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New York",
+        "Clinton County",
+        "Plattsburgh"
+      ]
+    },
+    "salary_is_predicted": "1",
+    "title": "Drive with Uber: Earn at least $1685 when you complete 160 trips."
+  },
+  {
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation",
+    "salary_is_predicted": "1",
+    "location": {
+      "area": [
+        "US",
+        "Ohio",
+        "Greene County",
+        "Beaver Creek",
+        "Alpha"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Alpha, Beaver Creek"
+    },
+    "salary_max": 108808.46,
+    "salary_min": 108808.46,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Encompass Health"
+    },
+    "longitude": -84.019043,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:35:29Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025915?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=D5D8C642725B501F416E9FA70E513A35F8CBC99D",
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTkxNSIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.0cyjRNBILe0MRx-ReWzrcyWelA-8puR97UufrrIt-fs",
+    "id": "6022025915",
+    "latitude": 39.708631
+  },
+  {
+    "latitude": 31.542391,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025215?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=805868AD57F48012CBA8C2AB73F285C0E5F13481",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:33:37Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTIxNSIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.iLaS9QCRhgSe6u8bOmUxEBAGkrxhifdLRapTA4Ymmb4",
+    "id": "6022025215",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "longitude": -96.833602,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "salary_max": 53949.69,
+    "salary_min": 53949.69,
+    "location": {
+      "area": [
+        "US",
+        "Texas",
+        "McLennan County",
+        "Mart"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Mart, McLennan County"
+    },
+    "salary_is_predicted": "1"
+  },
+  {
+    "category": {
+      "label": "Travel Jobs",
+      "tag": "travel-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "longitude": -75.486122,
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "salary_max": 40746.17,
+    "salary_min": 40746.17,
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Pennsylvania",
+        "Montgomery County",
+        "Red Hill"
+      ],
+      "display_name": "Red Hill, Montgomery County"
+    },
+    "title": "Drive with Uber - Earn at least $2430 in your first 180 trips with Uber.",
+    "latitude": 40.376137,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTIwNSIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.wOx12Qlzvxg-ppBIuG03yE8g2c29ZmWEvFzaNRciTIU",
+    "id": "6022025205",
+    "description": "Earn at least $2430 driving with Uber when you complete your first 180 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 180 trips with Ub…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025205?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=4E621B5E2FED2BC969BA56E32F1443A3B9B7FAFE",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:33:37Z"
+  },
+  {
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required",
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Utah",
+        "Summit County",
+        "Henefer"
+      ],
+      "display_name": "Henefer, Summit County"
+    },
+    "salary_min": 47825.59,
+    "salary_max": 47825.59,
+    "longitude": -111.498258,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "created": "2026-12-26T12:33:37Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025213?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=66A8CD3E42C558F339761AE8BE102AAAE94177D6",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "id": "6022025213",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTIxMyIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.rqODDwyGE_BQlq8au_9TZkqQOSMt08lDZWc2tKLqgiM",
+    "latitude": 41.016613
+  },
+  {
+    "salary_max": 48272.64,
+    "salary_min": 48272.64,
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Myton, Duchesne County",
+      "area": [
+        "US",
+        "Utah",
+        "Duchesne County",
+        "Myton"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "longitude": -110.048,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1MjE0In0.mi6dj7gxK3RwjXzY_ax4vT7rvheUxBHREzMFKKxMm88",
+    "id": "6022025214",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025214?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=717458182C32496BD1780A10A8E7AB1FFD76CD88",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:33:37Z",
+    "latitude": 40.194
+  },
+  {
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New York",
+        "Onondaga County",
+        "Van Buren"
+      ],
+      "display_name": "Van Buren, Onondaga County"
+    },
+    "salary_min": 35846.88,
+    "salary_max": 35846.88,
+    "title": "Earn Cash - Drive with Uber",
+    "longitude": -76.297544,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Uber"
+    },
+    "category": {
+      "label": "Travel Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs"
+    },
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "contract_time": "full_time",
+    "id": "6022025204",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1MjA0In0.-8fU9p732x85kCo1gnD33tCM1g_hJyt1_doV8VeGEDk",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:33:37Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025204?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=E8B4449F4F2C28F3841D5FBDD8A8D9768004C04C",
+    "latitude": 43.090291
+  },
+  {
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "longitude": -82.888276,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "title": "Houseparents - Relocation to Hershey, PA Required",
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Groveport, Franklin County",
+      "area": [
+        "US",
+        "Ohio",
+        "Franklin County",
+        "Groveport"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_min": 58121.01,
+    "salary_max": 58121.01,
+    "latitude": 39.853206,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:33:37Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025216?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=F8C8A94835F832BE45F73C97CBB24132EC0AF7E6",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "id": "6022025216",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1MjE2In0.iH4YeqGRHBNKXBxmTYXkpmB1cHK1vBYbKB3gIzrYEO4"
+  },
+  {
+    "location": {
+      "display_name": "Eustace, Henderson County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Texas",
+        "Henderson County",
+        "Eustace"
+      ]
+    },
+    "salary_is_predicted": "1",
+    "salary_max": 45494.45,
+    "salary_min": 45494.45,
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required",
+    "longitude": -96.006635,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1MjA4In0.H8DLav9tiN-zJPyGsNv_bqRm5_vSudCPaP3aX1akACE",
+    "id": "6022025208",
+    "created": "2026-12-26T12:33:37Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025208?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=633F1FA52BB65978CE1CEB789108E21C014DAE57",
+    "latitude": 32.30709
+  },
+  {
+    "salary_max": 36799.86,
+    "salary_min": 36799.86,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New York",
+        "Madison County",
+        "Chittenango"
+      ],
+      "display_name": "Chittenango, Madison County"
+    },
+    "salary_is_predicted": "1",
+    "title": "Choose your schedule - Earn At Least $1800 For Your First 170 Trips, Guaranteed.",
+    "category": {
+      "label": "Travel Jobs",
+      "tag": "travel-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -75.87444,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1MjAyIn0.lh4kEpkJ6hp6ig-OLWnipghoiSZCY2rthR5CzIWcXv4",
+    "id": "6022025202",
+    "contract_time": "full_time",
+    "description": "Earn at least $1800 driving with Uber when you complete your first 170 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 170 trips with Ub…",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025202?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=223AD89F7FDA038FFC0276E4EB55471561246CB2",
+    "created": "2026-12-26T12:33:37Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "latitude": 43.0536
+  },
+  {
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -96.966956,
+    "category": {
+      "tag": "travel-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Travel Jobs"
+    },
+    "title": "Choose your schedule - Earn At Least $2120 For Your First 155 Trips, Guaranteed.",
+    "location": {
+      "area": [
+        "US",
+        "Texas",
+        "Denton County",
+        "Providence Village"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Providence Village, Denton County"
+    },
+    "salary_is_predicted": "1",
+    "salary_max": 46714.95,
+    "salary_min": 46714.95,
+    "latitude": 33.246842,
+    "created": "2026-12-26T12:33:36Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025193?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=525CB1C9C69C32742AFD6AFED3F61BB2CFA96FC3",
+    "contract_time": "full_time",
+    "description": "Earn at least $2120 driving with Uber when you complete your first 155 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 155 trips with Ub…",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1MTkzIn0.ObmMSc6APmJZTE02VX6YiCcvYdENxtTHvdGNPXMwDww",
+    "id": "6022025193"
+  },
+  {
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "longitude": -121.579728,
+    "salary_min": 59534.28,
+    "salary_max": 59534.28,
+    "location": {
+      "display_name": "Thermalito, Butte County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "California",
+        "Butte County",
+        "Thermalito"
+      ]
+    },
+    "salary_is_predicted": "1",
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "latitude": 39.533018,
+    "id": "6022025161",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1MTYxIn0.2S-PxSvqsLPuGJe9C22_2o9Wr9568IQsDTsn4Ufi9E0",
+    "contract_time": "full_time",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025161?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=C38FFC43D818E905679822496FB0FD8CC3E7AD40",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:33:34Z"
+  },
+  {
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Utah",
+        "Sevier County",
+        "Aurora"
+      ],
+      "display_name": "Aurora, Sevier County"
+    },
+    "salary_is_predicted": "1",
+    "salary_min": 47333.68,
+    "salary_max": 47333.68,
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -111.93558,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "id": "6022025163",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1MTYzIn0.wyiAyIqqVCFBKScAty5H-niYnS5ji6tHAFp-10xb0i0",
+    "created": "2026-12-26T12:33:34Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025163?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=4B19FD90E082B52FA17D726681F4BDBB2639360E",
+    "latitude": 38.921236
+  },
+  {
+    "title": "Earn Extra Income Driving",
+    "salary_max": 41276.79,
+    "salary_min": 41276.79,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New York",
+        "Oneida County",
+        "Cassville"
+      ],
+      "display_name": "Cassville, Oneida County"
+    },
+    "salary_is_predicted": "1",
+    "category": {
+      "label": "Travel Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs"
+    },
+    "longitude": -75.249451,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Uber"
+    },
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025166?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=E7F6EE0C6E8CE1399E902218A383218DDB09D516",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:33:34Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTE2NiIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.ydy2nCHt6BGGqN46yxxE2eyIazsYiXf5wh-D7KWcyrI",
+    "id": "6022025166",
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "contract_time": "full_time",
+    "latitude": 42.922779
+  },
+  {
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -88.23918,
+    "category": {
+      "label": "Part time Jobs",
+      "tag": "part-time-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "title": "Looking For Part-Time Jobs? - Drive with Uber",
+    "location": {
+      "area": [
+        "US",
+        "Illinois",
+        "McHenry County",
+        "Cary"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Cary, McHenry County"
+    },
+    "salary_is_predicted": "1",
+    "salary_min": 35730.7,
+    "salary_max": 35730.7,
+    "latitude": 42.21888,
+    "created": "2026-12-26T12:33:34Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025162?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=35C3DD82DA5387E570C96E17C9E322214C3A3602",
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "contract_time": "full_time",
+    "id": "6022025162",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNTE2MiIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.s9kKKhVg60sEAp1XyAuZ-rNiqZmp1QbYQfbdzArMrZQ"
+  },
+  {
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Ohio",
+        "Butler County",
+        "Trenton"
+      ],
+      "display_name": "Trenton, Butler County"
+    },
+    "salary_max": 91614.12,
+    "salary_min": 91614.12,
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation",
+    "longitude": -84.465909,
+    "company": {
+      "display_name": "Encompass Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI1MTU0In0.GpYolnRmZO1sY7bzIB1IUx3N8imt4-vciRFMvOKWXz0",
+    "id": "6022025154",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:33:33Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022025154?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=4D9ED1999237FA4478B107204A34D50A02B6E00D",
+    "latitude": 39.482777
+  },
+  {
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI0NDEzIn0.r21A7zBoGxGZTIVKnCxX5T4dN5PtrPS6iysH4At_Fqk",
+    "id": "6022024413",
+    "created": "2026-12-26T12:31:43Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024413?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=7FE3E6259355336E3A1E9C63E9FA02C4E5CC3E4A",
+    "latitude": 39.95741,
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Castleton, Marion County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Indiana",
+        "Marion County",
+        "Castleton"
+      ]
+    },
+    "salary_max": 57462.18,
+    "salary_min": 57462.18,
+    "title": "Student Support Caregiver - Relocation to Hershey, PA Required",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "longitude": -86.01911,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    }
+  },
+  {
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024410?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=51721F1D7294CC539394DEE3F7DD3D0DD8A64110",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:31:43Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNDQxMCIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.JWZ0vsR4XTfTdfXcnu_5fS7jILhLrwm7ZIy65jzF9tI",
+    "id": "6022024410",
+    "contract_time": "full_time",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "latitude": 32.582941,
+    "title": "Youth Development Specialist - Relocation to Hershey, PA Required",
+    "salary_max": 56714.79,
+    "salary_min": 56714.79,
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Georgia",
+        "Emanuel County",
+        "Twin City"
+      ],
+      "display_name": "Twin City, Emanuel County"
+    },
+    "salary_is_predicted": "1",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -82.155122
+  },
+  {
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "California",
+        "San Bernardino County",
+        "Rancho Cucamonga"
+      ],
+      "display_name": "Rancho Cucamonga, San Bernardino County"
+    },
+    "salary_min": 54279.26,
+    "salary_max": 54279.26,
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -117.614146,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "id": "6022024387",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI0Mzg3In0.rISz8lN2S4J9oxUAHl6KJWKXLzvl8g5bJQDa2_jNRvQ",
+    "created": "2026-12-26T12:31:40Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024387?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=D8868EA627F892EF7EBF9B1B94F252DB852E396E",
+    "latitude": 34.135667
+  },
+  {
+    "latitude": 41.482962,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI0MzY0In0.0j0-IF6O8ygYlpv1BMeiwPmxwFxBybIOpOlVpiczMUw",
+    "id": "6022024364",
+    "description": "Earn at least $2835 driving with Uber when you complete your first 200 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 200 trips with Ub…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024364?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=DA2603C659630522C99D4780DF0E2CF47154BC8D",
+    "created": "2026-12-26T12:31:39Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "category": {
+      "label": "Travel Jobs",
+      "tag": "travel-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "longitude": -87.724744,
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "salary_max": 33384.68,
+    "salary_min": 33384.68,
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Illinois",
+        "Cook County",
+        "Richton Park"
+      ],
+      "display_name": "Richton Park, Cook County"
+    },
+    "title": "Drive with Uber - Earn at least $2835 in your first 200 trips with Uber."
+  },
+  {
+    "latitude": 41.391003,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:31:39Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024378?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=F56D1242B656B4C07173B7A3BED4DA5DEA830DD5",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "id": "6022024378",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNDM3OCIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.c5hUp0X2q6PjVg0OfesTEiwWDwS3U7Xmpn7X_EIdNs4",
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -81.762295,
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "title": "Houseparents - Relocation to Hershey, PA Required",
+    "location": {
+      "display_name": "Parma Heights, Cuyahoga County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Ohio",
+        "Cuyahoga County",
+        "Parma Heights"
+      ]
+    },
+    "salary_is_predicted": "1",
+    "salary_min": 57718.34,
+    "salary_max": 57718.34
+  },
+  {
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -75.59165,
+    "category": {
+      "label": "Travel Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs"
+    },
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Smyrna, Chenango County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New York",
+        "Chenango County",
+        "Smyrna"
+      ]
+    },
+    "salary_min": 50804.35,
+    "salary_max": 50804.35,
+    "title": "Don’t Own a Car? Explore Vehicle Options to Drive With Uber.",
+    "latitude": 42.679377,
+    "contract_time": "full_time",
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "id": "6022024382",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI0MzgyIn0.yj_5mMNB9RzGjbRUX8MSy3LJLULpsgV-3kJTnUgkUns",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:31:39Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024382?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=AEC524ABC85964739142CEA96320093539AE8C65"
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI0MzgwIn0.oJbBAQArjeucDlL0omab6g1Kk_yjcqXnaK9rwlzxhxA",
+    "id": "6022024380",
+    "description": "What is Uber? Driving with Uber is an alternative to a part-time or full-time job and can get you earning cash on the road quickly. Driving with Uber allows you to earn quick cash while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary) Why Drive With Uber?: Receive your earnings fast: With Uber, you can cash out your earnings up to 5 times a day with Instant Pay. You are your own boss: You decide how much or little you want to drive a…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024380?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=A9E2066F0A01819F6A23CA37EE4BC9111C329273",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:31:39Z",
+    "latitude": 43.111525,
+    "salary_max": 44088.93,
+    "salary_min": 44088.93,
+    "location": {
+      "area": [
+        "US",
+        "New York",
+        "Monroe County",
+        "East Rochester"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "East Rochester, Monroe County"
+    },
+    "salary_is_predicted": "1",
+    "title": "Seasonal - Drive with Uber",
+    "category": {
+      "label": "Travel Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "travel-jobs"
+    },
+    "longitude": -77.490226,
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "salary_max": 49453.65,
+    "salary_min": 49453.65,
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Emeryville, Alameda County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "California",
+        "Alameda County",
+        "Emeryville"
+      ]
+    },
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required",
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -122.285247,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNDM4MSIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.gcEPCB5dCl_hDKZFkZ1HvU_WnL5vNPDz6YyP2joDF7k",
+    "id": "6022024381",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024381?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=F852EC6B7A9659B54119D0DD1FB32CDC8DAF22DF",
+    "created": "2026-12-26T12:31:39Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "latitude": 37.831316
+  },
+  {
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "longitude": -112.018011,
+    "company": {
+      "display_name": "US Prog Partner Whatjobs JB CPA",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "salary_min": 58353.39,
+    "salary_max": 58353.39,
+    "salary_is_predicted": "1",
+    "location": {
+      "area": [
+        "US",
+        "Utah",
+        "Salt Lake County",
+        "South Jordan"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "South Jordan, Salt Lake County"
+    },
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "latitude": 40.555448,
+    "id": "6022024377",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNDM3NyIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.IhsNkX_2RwzpYiCxwShLctriBiTD0snu1QvhKl72ezQ",
+    "contract_time": "full_time",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024377?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=64FA52E48F8F6F465B40F48E5DE4F19894E41C4F",
+    "created": "2026-12-26T12:31:39Z",
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation",
+    "location": {
+      "display_name": "Vandalia, Montgomery County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Ohio",
+        "Montgomery County",
+        "Vandalia"
+      ]
+    },
+    "salary_is_predicted": "1",
+    "salary_min": 139681.92,
+    "salary_max": 139681.92,
+    "longitude": -84.2307,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Encompass Health"
+    },
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "created": "2026-12-26T12:31:38Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024360?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=281CB754F426310FA0154DD6F48EE0E6AB224CAE",
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …",
+    "contract_time": "full_time",
+    "id": "6022024360",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyNDM2MCIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.-7GSVJWHgI3Pzcav9govfxfANGPWONqsVJsM5Bv5_-w",
+    "latitude": 39.89304
+  },
+  {
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "longitude": -83.840797,
+    "company": {
+      "display_name": "Encompass Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation",
+    "salary_max": 123680.66,
+    "salary_min": 123680.66,
+    "location": {
+      "area": [
+        "US",
+        "Ohio",
+        "Clinton County",
+        "Wilmington"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Wilmington, Clinton County"
+    },
+    "salary_is_predicted": "1",
+    "latitude": 39.453303,
+    "redirect_url": "https://www.adzuna.com/land/ad/6022024361?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=5D691CEAA7A18217AF264EC09532E4E2C96E0D7E",
+    "created": "2026-12-26T12:31:38Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDI0MzYxIn0.xU_5D2EqwYOVT86imzET2m_66pF8oO2nT9-9w7Kf3ew",
+    "id": "6022024361",
+    "contract_time": "full_time",
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …"
+  },
+  {
+    "created": "2026-12-26T12:29:49Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022023699?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=83FB2BD00120A7DBDC023B701A3588AB601CBCCB",
+    "contract_time": "full_time",
+    "description": "Encompass Health is seeking a Physical Therapy Team Leader to guide a multidisciplinary rehab team in delivering exceptional inpatient care. In this role, you will coordinate and supervise PT staff, manage caseloads, and ensure high-quality, evidence-based treatment plans for patients recovering from major illnesses and injuries. You will mentor therapists, support professional development, and collaborate closely with physicians, nurses, and other clinicians to drive optimal outcomes, safety, …",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDIzNjk5In0.6-S2QRHtEYcm9tiVJ0Wk9tYnSRB52zGh_biiCf-x8yw",
+    "id": "6022023699",
+    "latitude": 39.805644,
+    "title": "Lead Physical Therapist - Inpatient Rehabilitation",
+    "location": {
+      "display_name": "Trotwood, Montgomery County",
+      "area": [
+        "US",
+        "Ohio",
+        "Montgomery County",
+        "Trotwood"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_is_predicted": "1",
+    "salary_max": 113056.94,
+    "salary_min": 113056.94,
+    "company": {
+      "display_name": "Encompass Health",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -84.259449,
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    }
+  },
+  {
+    "latitude": 37.322998,
+    "created": "2026-12-26T12:29:48Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022023690?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=B65BDC642FD61A89D95F48E58845B0D7D3527A82",
+    "contract_time": "full_time",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "id": "6022023690",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDIzNjkwIn0.DsVr29jLBjYlr0uGE1vqpfUESGUHN0cjaWCFj8u7deY",
+    "longitude": -122.032182,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "title": "Residential Youth Caregiver - Relocation to Hershey, PA Required",
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Cupertino, Santa Clara County",
+      "area": [
+        "US",
+        "California",
+        "Santa Clara County",
+        "Cupertino"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_min": 49765,
+    "salary_max": 49765
+  },
+  {
+    "category": {
+      "tag": "travel-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Travel Jobs"
+    },
+    "longitude": -96.5538,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Uber"
+    },
+    "salary_max": 44846.91,
+    "salary_min": 44846.91,
+    "location": {
+      "display_name": "Rowlett, Dallas",
+      "area": [
+        "US",
+        "Texas",
+        "Dallas",
+        "Rowlett"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_is_predicted": "1",
+    "title": "Drive with Uber: Earn at least $2120 when you complete 155 trips.",
+    "latitude": 32.8914,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyMzY4OSIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.LQ3WpwsktBrnPfBuMrzNuwz-GhbGuxYYHTvYYw4qD-o",
+    "id": "6022023689",
+    "description": "Earn at least $2120 driving with Uber when you complete your first 155 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 155 trips with Ub…",
+    "contract_time": "full_time",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022023689?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=2A67477FD39A89D3507ED44AD8D6B28DEC4BC838",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:29:48Z"
+  },
+  {
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "New York",
+        "Genesee County",
+        "Batavia"
+      ],
+      "display_name": "Batavia, Genesee County"
+    },
+    "salary_max": 44387.12,
+    "salary_min": 44387.12,
+    "title": "Drive with Uber: Earn at least $1685 when you complete 160 trips, guaranteed",
+    "company": {
+      "display_name": "Uber",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "longitude": -78.194305,
+    "category": {
+      "tag": "travel-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Travel Jobs"
+    },
+    "description": "Earn at least $1685 driving with Uber when you complete your first 160 trips in 30 days. Why Uber? Driving is an easy way to boost your income while maintaining the flexibility your schedule requires (gig, part-time, full-time, seasonal, hourly, or temporary). What you need to know: Signup in seconds: Get started today and we’ll provide support along the way. Get paid fast: Cash out up to 5X a day with Uber’s Instant Pay. Guaranteed earnings: Earnings guaranteed for your first 160 trips with Ub…",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDIzNjgyIn0.oc32eMHuwgvMNYQ6dP808-JBCNqafTckXkT8JaQTte8",
+    "id": "6022023682",
+    "created": "2026-12-26T12:29:47Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022023682?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=1C8E8AFA6C5DB5B402C71214983EC03FA05E9231",
+    "latitude": 42.996891
+  },
+  {
+    "title": "Houseparents, Full-Time - Relocation to Hershey, PA Required",
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Fond Du Lac, Fond du Lac County",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Wisconsin",
+        "Fond du Lac County",
+        "Fond Du Lac"
+      ]
+    },
+    "salary_max": 61293.72,
+    "salary_min": 61293.72,
+    "longitude": -88.367044,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "US Prog Partner Whatjobs JB CPA"
+    },
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    },
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:29:47Z",
+    "redirect_url": "https://www.adzuna.com/land/ad/6022023687?se=7gqhVlYB8hGHI91A7Qtd0g&utm_medium=api&utm_source=abfa41a4&v=7F83383B7A176BE3C8DD6B249CFA1C4DCF627635",
+    "description": "Description: Located in Hershey, PA, Milton Hershey School (MHS) is a top-notch home and school where over 2,200 pre-K through 12th grade students from disadvantaged backgrounds are provided an extraordinary, cost-free, career-focused education. This is made possible by the generosity of Milton and Catherine Hershey, who established the school in 1909 and ensured it was fully endowed. Thanks to their foresight and generosity, the school has over 12,000 graduates and continues to expand to serve…",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAyMjAyMzY4NyIsInMiOiI3Z3FoVmxZQjhoR0hJOTFBN1F0ZDBnIn0.47qRHQ31wz7C83sJk96no-KkrOADVwFIMjMqIVqwKUE",
+    "id": "6022023687",
+    "latitude": 43.756021
+  },
+  {
+    "description": "Location: Austin, TX Facility: Ascension Seton Medical Center Austin Specialty: CVICU Schedule: Night Shift | Full-time Ascension is a leading nonprofit Catholic health system with a culture and associate experience grounded in service, growth, care and connection. We empower our 99,000 associates to bring their skills and expertise every day to reimagining healthcare, together. Recognized as one of the Best 150 Places to Work in Healthcare and a Military-Friendly Gold Employer, you'll find an …",
+    "contract_time": "full_time",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDIzMjUzIn0.m8tCZvp_6_KYVmXMLaCerWmNj7t1Lu9aEDL97dxYlMU",
+    "id": "6022023253",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:28:37Z",
+    "redirect_url": "https://www.adzuna.com/details/6022023253?utm_medium=api&utm_source=abfa41a4",
+    "latitude": 30.271158,
+    "salary_is_predicted": "1",
+    "location": {
+      "display_name": "Austin, Travis County",
+      "area": [
+        "US",
+        "Texas",
+        "Travis County",
+        "Austin"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "salary_max": 61560.09,
+    "salary_min": 61560.09,
+    "title": "Registered Nurse CVICU",
+    "longitude": -97.741701,
+    "company": {
+      "display_name": "Ascension",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs",
+      "label": "Healthcare & Nursing Jobs"
+    }
+  },
+  {
+    "title": "Registered Nurse Orthopedic",
+    "salary_max": 93445.28,
+    "salary_min": 93445.28,
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Texas",
+        "Travis County",
+        "Austin"
+      ],
+      "display_name": "Austin, Travis County"
+    },
+    "category": {
+      "label": "Healthcare & Nursing Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "healthcare-nursing-jobs"
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Ascension"
+    },
+    "longitude": -97.741701,
+    "redirect_url": "https://www.adzuna.com/details/6022023255?utm_medium=api&utm_source=abfa41a4",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-12-26T12:28:37Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDIzMjU1In0.ur0vfuU0MGF1RjuzncDIvkATQ099R4rfVMt_H6NYeqE",
+    "id": "6022023255",
+    "description": "Location: Austin, TX Facility: Dell Seton Medical Center Specialty: Orthopedic Schedule: Day Shift | Full-time Ascension is a leading nonprofit Catholic health system with a culture and associate experience grounded in service, growth, care and connection. We empower our 99,000 associates to bring their skills and expertise every day to reimagining healthcare, together. Recognized as one of the Best 150 Places to Work in Healthcare and a Military-Friendly Gold Employer, you'll find an inclusive…",
+    "contract_time": "full_time",
+    "latitude": 30.271158
+  },
+  {
+    "created": "2026-12-26T12:28:37Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.com/details/6022023259?utm_medium=api&utm_source=abfa41a4",
+    "description": "Location: Round Rock, TX Facility: Ascension Seton Medical Center Williamson Specialty: Med Surg Schedule: Day Shift | Full-time Ascension is a leading nonprofit Catholic health system with a culture and associate experience grounded in service, growth, care and connection. We empower our 99,000 associates to bring their skills and expertise every day to reimagining healthcare, together. Recognized as one of the Best 150 Places to Work in Healthcare and a Military-Friendly Gold Employer, you'll…",
+    "contract_time": "full_time",
+    "id": "6022023259",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiN2dxaFZsWUI4aEdISTkxQTdRdGQwZyIsImkiOiI2MDIyMDIzMjU5In0.7jxLtt7PdNDaYGCqpczV7cHG2cuCznZyVc7PQ9w_ggw",
+    "latitude": 30.507353,
+    "title": "Registered Nurse Med Surg",
+    "salary_is_predicted": "1",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "US",
+        "Texas",
+        "Williamson County",
+        "Round Rock"
+      ],
+      "display_name": "Round Rock, Williamson County"
+    },
+    "salary_min": 123987.7,
+    "salary_max": 123987.7,
+    "longitude": -97.649709,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Ascension"
+    },
+    "category": {
+      "tag": "healthcare-nursing-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Healthcare & Nursing Jobs"
+    }
+  }
+]
